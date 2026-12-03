@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="aiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B10" />
+      <stop offset="50%" stop-color="#111624" />
+      <stop offset="100%" stop-color="#080A0E" />
+    </linearGradient>
+    <linearGradient id="aiAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <filter id="aiShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#aiBg)" />
+  <circle cx="950" cy="180" r="280" fill="#8B5CF6" opacity="0.09" filter="blur(80px)" />
+  <circle cx="250" cy="520" r="240" fill="#3B82F6" opacity="0.08" filter="blur(70px)" />
+
+  <g transform="translate(60, 40)" filter="url(#aiShadow)">
+    <rect width="1080" height="620" rx="16" fill="#0F141E" stroke="#222B3D" stroke-width="1.5" />
+    
+    <!-- Titlebar -->
+    <path d="M0 16 C0 7.16 7.16 0 16 0 L1064 0 C1072.84 0 1080 7.16 1080 16 L1080 52 L0 52 Z" fill="#151C2B" />
+    <circle cx="28" cy="26" r="6" fill="#EF4444" opacity="0.8" />
+    <circle cx="48" cy="26" r="6" fill="#F59E0B" opacity="0.8" />
+    <circle cx="68" cy="26" r="6" fill="#10B981" opacity="0.8" />
+    <text x="540" y="32" fill="#94A3B8" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="middle">AI Analytics Studio — Natural Language BI Workspace</text>
+
+    <!-- Chat Prompt Bar -->
+    <g transform="translate(180, 80)">
+      <rect width="720" height="54" rx="27" fill="#171F30" stroke="#3B82F6" stroke-opacity="0.4" />
+      <circle cx="34" cy="27" r="14" fill="url(#aiAccent)" />
+      <text x="64" y="33" fill="#E2E8F0" font-family="sans-serif" font-size="14">Show me our top 5 revenue drivers across European regions this quarter</text>
+      <rect x="635" y="10" width="70" height="34" rx="17" fill="url(#aiAccent)" />
+      <text x="670" y="32" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="600" text-anchor="middle">Query ↵</text>
+    </g>
+
+    <!-- Query Response Card -->
+    <g transform="translate(80, 160)">
+      <rect width="920" height="420" rx="12" fill="#131926" stroke="#202A3D" />
+      
+      <!-- Generated SQL Snippet -->
+      <g transform="translate(30, 24)">
+        <rect width="860" height="74" rx="8" fill="#0A0D14" stroke="#1E293B" />
+        <text x="16" y="24" fill="#64748B" font-family="monospace" font-size="11">-- Synthesized SQL (Validated in 18ms):</text>
+        <text x="16" y="44" fill="#60A5FA" font-family="monospace" font-size="12">SELECT region, product_category, SUM(revenue_net) AS total_rev</text>
+        <text x="16" y="62" fill="#A78BFA" font-family="monospace" font-size="12">FROM sales_records WHERE continent = 'Europe' GROUP BY 1, 2 ORDER BY 3 DESC LIMIT 5;</text>
+      </g>
+
+      <!-- Data Visual Area -->
+      <g transform="translate(30, 120)">
+        <!-- Chart 1: Curved Line & Area -->
+        <g transform="translate(0, 10)">
+          <rect width="530" height="260" rx="8" fill="#161E2E" stroke="#253047" />
+          <text x="20" y="32" fill="#F1F5F9" font-family="sans-serif" font-size="14" font-weight="600">Revenue Distribution Trendline</text>
+          
+          <!-- Curved Path -->
+          <path d="M 40 210 Q 140 180, 220 130 T 360 80 T 490 50 L 490 220 L 40 220 Z" fill="url(#aiAccent)" fill-opacity="0.12" />
+          <path d="M 40 210 Q 140 180, 220 130 T 360 80 T 490 50" fill="none" stroke="#6366F1" stroke-width="3" />
+          <circle cx="220" cy="130" r="5" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2" />
+          <circle cx="360" cy="80" r="5" fill="#8B5CF6" stroke="#FFFFFF" stroke-width="2" />
+          <circle cx="490" cy="50" r="6" fill="#EC4899" stroke="#FFFFFF" stroke-width="2" />
+        </g>
+
+        <!-- AI Insight Box -->
+        <g transform="translate(550, 10)">
+          <rect width="310" height="260" rx="8" fill="#161E2E" stroke="#253047" />
+          <text x="20" y="32" fill="#F1F5F9" font-family="sans-serif" font-size="14" font-weight="600">Automated Insights</text>
+          
+          <rect x="18" y="52" width="274" height="60" rx="6" fill="#1E293B" />
+          <text x="30" y="74" fill="#34D399" font-family="sans-serif" font-size="12" font-weight="bold">↑ Enterprise Tier Surge</text>
+          <text x="30" y="94" fill="#94A3B8" font-family="sans-serif" font-size="11">Germany &amp; UK up 34% due to new GDPR compliance launch.</text>
+
+          <rect x="18" y="124" width="274" height="60" rx="6" fill="#1E293B" />
+          <text x="30" y="146" fill="#60A5FA" font-family="sans-serif" font-size="12" font-weight="bold">→ SaaS Subscription Share</text>
+          <text x="30" y="166" fill="#94A3B8" font-family="sans-serif" font-size="11">Represents 72% of total European gross profit margin.</text>
+
+          <rect x="18" y="196" width="274" height="50" rx="6" fill="url(#aiAccent)" fill-opacity="0.15" stroke="#6366F1" stroke-opacity="0.3" />
+          <text x="30" y="226" fill="#A5B4FC" font-family="sans-serif" font-size="11" font-weight="500">Suggested: Export to board deck ↗</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

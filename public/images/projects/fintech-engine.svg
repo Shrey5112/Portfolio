@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fintechBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D12" />
+      <stop offset="100%" stop-color="#0F1F1D" />
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#fintechBg)" />
+  <circle cx="950" cy="200" r="280" fill="#10B981" opacity="0.08" filter="blur(80px)" />
+  <circle cx="200" cy="500" r="250" fill="#059669" opacity="0.06" filter="blur(70px)" />
+
+  <g transform="translate(60, 40)">
+    <rect width="1080" height="620" rx="16" fill="#0C1517" stroke="#16302B" stroke-width="1.5" />
+    
+    <!-- Titlebar -->
+    <path d="M0 16 C0 7.16 7.16 0 16 0 L1064 0 C1072.84 0 1080 7.16 1080 16 L1080 52 L0 52 Z" fill="#122223" />
+    <circle cx="28" cy="26" r="6" fill="#EF4444" opacity="0.8" />
+    <circle cx="48" cy="26" r="6" fill="#F59E0B" opacity="0.8" />
+    <circle cx="68" cy="26" r="6" fill="#10B981" opacity="0.8" />
+    <text x="540" y="32" fill="#94A3B8" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="middle">FinTech Microservices Engine — Double-Entry Ledger Core</text>
+
+    <!-- Top KPI Grid -->
+    <g transform="translate(40, 75)">
+      <rect width="230" height="85" rx="8" fill="#102021" stroke="#1B3835" />
+      <text x="18" y="30" fill="#6EE7B7" font-family="sans-serif" font-size="12">Settlement Rate</text>
+      <text x="18" y="62" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">3,540 tx/s</text>
+
+      <g transform="translate(255, 0)">
+        <rect width="230" height="85" rx="8" fill="#102021" stroke="#1B3835" />
+        <text x="18" y="30" fill="#6EE7B7" font-family="sans-serif" font-size="12">Ledger Discrepancy</text>
+        <text x="18" y="62" fill="#10B981" font-family="sans-serif" font-size="24" font-weight="700">$0.00 (0%)</text>
+      </g>
+
+      <g transform="translate(510, 0)">
+        <rect width="230" height="85" rx="8" fill="#102021" stroke="#1B3835" />
+        <text x="18" y="30" fill="#6EE7B7" font-family="sans-serif" font-size="12">Idempotency Lock Hits</text>
+        <text x="18" y="62" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">100% Guarded</text>
+      </g>
+
+      <g transform="translate(765, 0)">
+        <rect width="235" height="85" rx="8" fill="#102021" stroke="#1B3835" />
+        <text x="18" y="30" fill="#6EE7B7" font-family="sans-serif" font-size="12">Audit Hash Chain</text>
+        <text x="18" y="62" fill="#34D399" font-family="sans-serif" font-size="20" font-weight="700">SHA-256 Valid</text>
+      </g>
+    </g>
+
+    <!-- Ledger Transaction Stream Table -->
+    <g transform="translate(40, 185)">
+      <rect width="1000" height="395" rx="10" fill="#0D181A" stroke="#1A3330" />
+      <text x="24" y="36" fill="#F8FAFC" font-family="sans-serif" font-size="14" font-weight="600">Live Double-Entry Ledger Feed</text>
+      
+      <!-- Table Header -->
+      <rect x="20" y="55" width="960" height="36" rx="6" fill="#142827" />
+      <text x="40" y="78" fill="#6EE7B7" font-family="sans-serif" font-size="11" font-weight="600">TX ID</text>
+      <text x="200" y="78" fill="#6EE7B7" font-family="sans-serif" font-size="11" font-weight="600">DEBIT ACCOUNT</text>
+      <text x="400" y="78" fill="#6EE7B7" font-family="sans-serif" font-size="11" font-weight="600">CREDIT ACCOUNT</text>
+      <text x="620" y="78" fill="#6EE7B7" font-family="sans-serif" font-size="11" font-weight="600">AMOUNT</text>
+      <text x="800" y="78" fill="#6EE7B7" font-family="sans-serif" font-size="11" font-weight="600">STATUS</text>
+
+      <!-- Row 1 -->
+      <g transform="translate(20, 105)">
+        <text x="20" y="24" fill="#94A3B8" font-family="monospace" font-size="11">tx_982f...a12c</text>
+        <text x="180" y="24" fill="#F1F5F9" font-family="sans-serif" font-size="12">acc_us_treasury</text>
+        <text x="380" y="24" fill="#F1F5F9" font-family="sans-serif" font-size="12">acc_merchant_settle</text>
+        <text x="600" y="24" fill="#34D399" font-family="sans-serif" font-size="12" font-weight="bold">+$48,500.00 USD</text>
+        <rect x="780" y="6" width="80" height="24" rx="12" fill="#059669" fill-opacity="0.2" />
+        <text x="820" y="22" fill="#34D399" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Settled</text>
+      </g>
+
+      <!-- Row 2 -->
+      <g transform="translate(20, 155)">
+        <text x="20" y="24" fill="#94A3B8" font-family="monospace" font-size="11">tx_741b...88df</text>
+        <text x="180" y="24" fill="#F1F5F9" font-family="sans-serif" font-size="12">acc_user_wallet_9</text>
+        <text x="380" y="24" fill="#F1F5F9" font-family="sans-serif" font-size="12">acc_escrow_pool</text>
+        <text x="600" y="24" fill="#34D399" font-family="sans-serif" font-size="12" font-weight="bold">+$1,250.00 USD</text>
+        <rect x="780" y="6" width="80" height="24" rx="12" fill="#059669" fill-opacity="0.2" />
+        <text x="820" y="22" fill="#34D399" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Settled</text>
+      </g>
+
+      <!-- Row 3 -->
+      <g transform="translate(20, 205)">
+        <text x="20" y="24" fill="#94A3B8" font-family="monospace" font-size="11">tx_554a...c901</text>
+        <text x="180" y="24" fill="#F1F5F9" font-family="sans-serif" font-size="12">acc_clearing_house</text>
+        <text x="380" y="24" fill="#F1F5F9" font-family="sans-serif" font-size="12">acc_payout_reserve</text>
+        <text x="600" y="24" fill="#34D399" font-family="sans-serif" font-size="12" font-weight="bold">+$124,890.50 USD</text>
+        <rect x="780" y="6" width="80" height="24" rx="12" fill="#059669" fill-opacity="0.2" />
+        <text x="820" y="22" fill="#34D399" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Settled</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ecomBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0B0F19" />
+    </linearGradient>
+    <linearGradient id="ecomAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+    <filter id="ecomShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="700" fill="url(#ecomBg)" />
+  <circle cx="1000" cy="180" r="280" fill="#F59E0B" opacity="0.10" filter="blur(80px)" />
+  <circle cx="200" cy="520" r="260" fill="#3B82F6" opacity="0.10" filter="blur(75px)" />
+
+  <!-- Main Window -->
+  <g transform="translate(60, 40)" filter="url(#ecomShadow)">
+    <rect width="1080" height="620" rx="16" fill="#131B2B" stroke="#253248" stroke-width="1.5" />
+    
+    <!-- Titlebar -->
+    <path d="M0 16 C0 7.16 7.16 0 16 0 L1064 0 C1072.84 0 1080 7.16 1080 16 L1080 52 L0 52 Z" fill="#192336" />
+    <circle cx="28" cy="26" r="6" fill="#EF4444" opacity="0.8" />
+    <circle cx="48" cy="26" r="6" fill="#F59E0B" opacity="0.8" />
+    <circle cx="68" cy="26" r="6" fill="#10B981" opacity="0.8" />
+    <text x="540" y="32" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" text-anchor="middle">React Custom E-Commerce Storefront — Interactive Product Catalog &amp; Cart</text>
+
+    <!-- Navbar inside app -->
+    <rect x="0" y="52" width="1080" height="56" fill="#151E2E" />
+    <line x1="0" y1="108" x2="1080" y2="108" stroke="#253248" stroke-width="1" />
+    <text x="36" y="86" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800">NOVA<tspan fill="#F59E0B">STORE</tspan></text>
+    
+    <!-- Search Bar in Store -->
+    <rect x="220" y="66" width="380" height="32" rx="8" fill="#0E1522" stroke="#2D3B52" stroke-width="1" />
+    <text x="236" y="86" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Search high-performance hardware, audio, gear...</text>
+
+    <!-- Cart Button with Badge -->
+    <rect x="940" y="64" width="104" height="34" rx="8" fill="url(#ecomAccent)" />
+    <text x="980" y="85" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">Cart (3)</text>
+
+    <!-- Main Store Body -->
+    <!-- Filter Sidebar -->
+    <rect x="0" y="108" width="220" height="512" fill="#111827" />
+    <line x1="220" y1="108" x2="220" y2="620" stroke="#253248" stroke-width="1" />
+    <text x="24" y="142" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Categories</text>
+    
+    <text x="24" y="174" fill="#F59E0B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">● All Products</text>
+    <text x="24" y="204" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">○ Electronics</text>
+    <text x="24" y="234" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">○ Audio &amp; Sound</text>
+    <text x="24" y="264" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">○ Workspace Gear</text>
+
+    <!-- Product Grid -->
+    <g transform="translate(244, 128)">
+      <!-- Item 1 -->
+      <g transform="translate(0, 0)">
+        <rect width="250" height="230" rx="10" fill="#162030" stroke="#283850" stroke-width="1" />
+        <rect x="14" y="14" width="222" height="120" rx="6" fill="#202D42" />
+        <circle cx="125" cy="74" r="32" fill="#3B82F6" opacity="0.4" />
+        <text x="14" y="160" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Wireless Noise-Canceling Headset</text>
+        <text x="14" y="180" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">40hr battery · High fidelity</text>
+        <text x="14" y="208" fill="#F59E0B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">$249.00</text>
+        <rect x="156" y="190" width="80" height="28" rx="6" fill="#3B82F6" />
+        <text x="196" y="208" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Add to Cart</text>
+      </g>
+
+      <!-- Item 2 -->
+      <g transform="translate(270, 0)">
+        <rect width="250" height="230" rx="10" fill="#162030" stroke="#283850" stroke-width="1" />
+        <rect x="14" y="14" width="222" height="120" rx="6" fill="#202D42" />
+        <rect x="55" y="44" width="140" height="60" rx="4" fill="#8B5CF6" opacity="0.4" />
+        <text x="14" y="160" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Mechanical Keychron Keyboard</text>
+        <text x="14" y="180" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Hot-swappable · RGB backlit</text>
+        <text x="14" y="208" fill="#F59E0B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">$129.00</text>
+        <rect x="156" y="190" width="80" height="28" rx="6" fill="#3B82F6" />
+        <text x="196" y="208" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Add to Cart</text>
+      </g>
+
+      <!-- Item 3 -->
+      <g transform="translate(540, 0)">
+        <rect width="250" height="230" rx="10" fill="#162030" stroke="#283850" stroke-width="1" />
+        <rect x="14" y="14" width="222" height="120" rx="6" fill="#202D42" />
+        <circle cx="125" cy="74" r="28" fill="#10B981" opacity="0.4" />
+        <text x="14" y="160" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Ergonomic Precision Mouse</text>
+        <text x="14" y="180" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Dual wireless · Magnetic scroll</text>
+        <text x="14" y="208" fill="#F59E0B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">$99.00</text>
+        <rect x="156" y="190" width="80" height="28" rx="6" fill="#3B82F6" />
+        <text x="196" y="208" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Add to Cart</text>
+      </g>
+
+      <!-- Bottom Status Row -->
+      <g transform="translate(0, 252)">
+        <rect width="790" height="110" rx="10" fill="#141C2A" stroke="#233044" stroke-width="1" />
+        <text x="24" y="32" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">React Architecture Highlights</text>
+        <text x="24" y="56" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">• Component-based modular shopping cart with local state persistence and immediate totals recalculation</text>
+        <text x="24" y="78" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">• Dynamic search filtering, price range sliders, and responsive UI built with modern React hooks &amp; CSS3</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+# Dependencies & Build artifacts
+node_modules
+.next
+out
+build
+dist
+
+# Git & IDEs
+.git
+.gitignore
+.vscode
+.idea
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment local overrides (manage secrets at container runtime)
+.env*.local
+
+# Documentation & Misc
+README.md
+Dockerfile*
+docker-compose*.yml
+.dockerignore

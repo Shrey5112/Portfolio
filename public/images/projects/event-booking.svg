@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="evtBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19" />
+      <stop offset="50%" stop-color="#14132B" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <linearGradient id="evtPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="evtIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <filter id="evtShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#evtBg)" />
+  <circle cx="950" cy="180" r="280" fill="#8B5CF6" opacity="0.14" filter="blur(80px)" />
+  <circle cx="220" cy="540" r="260" fill="#EC4899" opacity="0.09" filter="blur(75px)" />
+
+  <g transform="translate(60, 40)" filter="url(#evtShadow)">
+    <rect width="1080" height="620" rx="16" fill="#131526" stroke="#252145" stroke-width="1.5" />
+    
+    <!-- Titlebar -->
+    <path d="M0 16 C0 7.16 7.16 0 16 0 L1064 0 C1072.84 0 1080 7.16 1080 16 L1080 52 L0 52 Z" fill="#1A1833" />
+    <circle cx="28" cy="26" r="6" fill="#EF4444" opacity="0.8" />
+    <circle cx="48" cy="26" r="6" fill="#F59E0B" opacity="0.8" />
+    <circle cx="68" cy="26" r="6" fill="#10B981" opacity="0.8" />
+    <text x="540" y="32" fill="#A5B4FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" text-anchor="middle">EventHub — Event Discovery &amp; Seat Booking Platform (Shrey5112)</text>
+
+    <!-- Top Navigation Bar in App -->
+    <rect x="0" y="52" width="1080" height="54" fill="#16152C" stroke="#252145" stroke-width="1" />
+    <text x="40" y="85" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800">Event<tspan fill="#A855F7">Hub</tspan></text>
+    
+    <!-- Search Bar in Header -->
+    <rect x="180" y="63" width="360" height="32" rx="8" fill="#201D3D" stroke="#312B5E" stroke-width="1" />
+    <circle cx="202" cy="79" r="5" stroke="#818CF8" stroke-width="1.5" fill="none" />
+    <text x="218" y="84" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Search concerts, conferences, meetups...</text>
+
+    <!-- User Profile in Header -->
+    <rect x="940" y="64" width="100" height="30" rx="8" fill="url(#evtPurple)" />
+    <text x="990" y="83" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Book Ticket</text>
+
+    <!-- Main Content Area: Featured Event Hero -->
+    <g transform="translate(40, 130)">
+      <rect width="660" height="230" rx="14" fill="#1C1838" stroke="#312B5E" stroke-width="1.2" />
+      <rect x="0" y="0" width="660" height="230" rx="14" fill="url(#evtIndigo)" fill-opacity="0.12" />
+      
+      <rect x="28" y="28" width="88" height="24" rx="12" fill="#8B5CF6" fill-opacity="0.25" stroke="#8B5CF6" stroke-opacity="0.4" />
+      <text x="72" y="44" fill="#C084FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" text-anchor="middle">UPCOMING</text>
+
+      <text x="28" y="90" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">Global Tech &amp; AI Developers Summit</text>
+      <text x="28" y="120" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13">Ahmedabad Convention Center · Live Keynotes &amp; Workshops</text>
+
+      <g transform="translate(28, 150)">
+        <text x="0" y="16" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Date: Saturday, Oct 24 · 10:00 AM IST</text>
+        <text x="0" y="38" fill="#10B981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Price: Free / ₹499 VIP</text>
+      </g>
+
+      <rect x="490" y="160" width="140" height="42" rx="10" fill="url(#evtPurple)" />
+      <text x="560" y="186" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Select Seats</text>
+    </g>
+
+    <!-- Right Side: Booking Summary & Cart -->
+    <g transform="translate(730, 130)">
+      <rect width="310" height="440" rx="14" fill="#1A1733" stroke="#2B2652" stroke-width="1.2" />
+      <text x="24" y="36" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Reservation Summary</text>
+      
+      <!-- Seat selection visual -->
+      <rect x="24" y="55" width="262" height="130" rx="10" fill="#131126" stroke="#252145" stroke-width="1" />
+      <text x="155" y="78" fill="#818CF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" text-anchor="middle">STAGE VIEW</text>
+      <line x1="45" y1="90" x2="265" y2="90" stroke="#818CF8" stroke-width="2" stroke-dasharray="4 4" />
+      
+      <!-- Seat circles -->
+      <g transform="translate(55, 105)">
+        <circle cx="15" cy="15" r="7" fill="#8B5CF6" />
+        <circle cx="45" cy="15" r="7" fill="#8B5CF6" />
+        <circle cx="75" cy="15" r="7" fill="#3B82F6" />
+        <circle cx="105" cy="15" r="7" fill="#10B981" />
+        <circle cx="135" cy="15" r="7" fill="#334155" />
+        <circle cx="165" cy="15" r="7" fill="#334155" />
+        <circle cx="195" cy="15" r="7" fill="#8B5CF6" />
+      </g>
+
+      <g transform="translate(24, 210)">
+        <text x="0" y="20" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Selected Tier</text>
+        <text x="262" y="20" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="end">VIP Pass (Row A)</text>
+
+        <text x="0" y="50" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Quantity</text>
+        <text x="262" y="50" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="end">2 Tickets</text>
+
+        <line x1="0" y1="75" x2="262" y2="75" stroke="#252145" stroke-width="1" />
+
+        <text x="0" y="105" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Total Amount</text>
+        <text x="262" y="105" fill="#10B981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" text-anchor="end">₹998.00</text>
+      </g>
+
+      <rect x="24" y="370" width="262" height="44" rx="10" fill="url(#evtPurple)" />
+      <text x="155" y="397" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Confirm &amp; Checkout</text>
+    </g>
+
+    <!-- Bottom Event Cards Row -->
+    <g transform="translate(40, 385)">
+      <!-- Card 1 -->
+      <rect width="320" height="185" rx="12" fill="#1A1733" stroke="#2B2652" stroke-width="1.2" />
+      <text x="20" y="36" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Full Stack Web Bootcamp</text>
+      <text x="20" y="60" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">TypeScript · Next.js · Node.js</text>
+      <rect x="20" y="80" width="70" height="22" rx="11" fill="#10B981" fill-opacity="0.15" />
+      <text x="55" y="95" fill="#10B981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Fast Filling</text>
+      <text x="20" y="150" fill="#A855F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Explore Event &rarr;</text>
+
+      <!-- Card 2 -->
+      <g transform="translate(340, 0)">
+        <rect width="320" height="185" rx="12" fill="#1A1733" stroke="#2B2652" stroke-width="1.2" />
+        <text x="20" y="36" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Vue &amp; React Architecture</text>
+        <text x="20" y="60" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">State management &amp; component patterns</text>
+        <rect x="20" y="80" width="70" height="22" rx="11" fill="#3B82F6" fill-opacity="0.15" />
+        <text x="55" y="95" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Live Demo</text>
+        <text x="20" y="150" fill="#A855F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Explore Event &rarr;</text>
+      </g>
+    </g>
+  </g>
+</svg>

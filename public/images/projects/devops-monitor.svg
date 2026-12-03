@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="devopsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A0F" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <filter id="glowGreen" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#10B981" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#devopsBg)" />
+  <circle cx="200" cy="200" r="250" fill="#0EA5E9" opacity="0.08" filter="blur(70px)" />
+  <circle cx="1000" cy="500" r="280" fill="#10B981" opacity="0.06" filter="blur(80px)" />
+
+  <g transform="translate(60, 40)">
+    <rect width="1080" height="620" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+    
+    <!-- Titlebar -->
+    <path d="M0 16 C0 7.16 7.16 0 16 0 L1064 0 C1072.84 0 1080 7.16 1080 16 L1080 52 L0 52 Z" fill="#162032" />
+    <circle cx="28" cy="26" r="6" fill="#EF4444" opacity="0.8" />
+    <circle cx="48" cy="26" r="6" fill="#F59E0B" opacity="0.8" />
+    <circle cx="68" cy="26" r="6" fill="#10B981" opacity="0.8" />
+    <text x="540" y="32" fill="#94A3B8" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="middle">Cloud DevOps Monitor — Cluster Topology &amp; Telemetry</text>
+
+    <!-- Stat Bar -->
+    <g transform="translate(40, 75)">
+      <rect width="230" height="85" rx="8" fill="#131D31" stroke="#233554" />
+      <text x="18" y="30" fill="#94A3B8" font-family="sans-serif" font-size="12">Pod Status</text>
+      <text x="18" y="62" fill="#10B981" font-family="sans-serif" font-size="24" font-weight="700">99.98% OK</text>
+      <circle cx="200" cy="42" r="8" fill="#10B981" filter="url(#glowGreen)" />
+
+      <g transform="translate(255, 0)">
+        <rect width="230" height="85" rx="8" fill="#131D31" stroke="#233554" />
+        <text x="18" y="30" fill="#94A3B8" font-family="sans-serif" font-size="12">CPU Throttling</text>
+        <text x="18" y="62" fill="#38BDF8" font-family="sans-serif" font-size="24" font-weight="700">1.2% Low</text>
+      </g>
+
+      <g transform="translate(510, 0)">
+        <rect width="230" height="85" rx="8" fill="#131D31" stroke="#233554" />
+        <text x="18" y="30" fill="#94A3B8" font-family="sans-serif" font-size="12">Global Latency P99</text>
+        <text x="18" y="62" fill="#F8FAFC" font-family="sans-serif" font-size="24" font-weight="700">42ms</text>
+      </g>
+
+      <g transform="translate(765, 0)">
+        <rect width="235" height="85" rx="8" fill="#131D31" stroke="#233554" />
+        <text x="18" y="30" fill="#94A3B8" font-family="sans-serif" font-size="12">Active Nodes</text>
+        <text x="18" y="62" fill="#A78BFA" font-family="sans-serif" font-size="24" font-weight="700">32 Clusters</text>
+      </g>
+    </g>
+
+    <!-- Cluster Topology Nodes -->
+    <g transform="translate(40, 185)">
+      <rect width="1000" height="395" rx="10" fill="#111A2C" stroke="#1E2D47" />
+      <text x="30" y="36" fill="#F8FAFC" font-family="sans-serif" font-size="14" font-weight="600">Distributed Mesh Topology</text>
+      
+      <!-- Connective Lines -->
+      <line x1="200" y1="200" x2="480" y2="120" stroke="#334E68" stroke-width="2" stroke-dasharray="4" />
+      <line x1="200" y1="200" x2="480" y2="280" stroke="#334E68" stroke-width="2" stroke-dasharray="4" />
+      <line x1="480" y1="120" x2="780" y2="120" stroke="#10B981" stroke-width="2" />
+      <line x1="480" y1="280" x2="780" y2="280" stroke="#38BDF8" stroke-width="2" />
+      <line x1="780" y1="120" x2="900" y2="200" stroke="#10B981" stroke-width="2" />
+      <line x1="780" y1="280" x2="900" y2="200" stroke="#38BDF8" stroke-width="2" />
+
+      <!-- Gateway Node -->
+      <circle cx="200" cy="200" r="36" fill="#1E293B" stroke="#6366F1" stroke-width="3" />
+      <text x="200" y="204" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">API GW</text>
+
+      <!-- Worker 1 -->
+      <circle cx="480" cy="120" r="32" fill="#1E293B" stroke="#10B981" stroke-width="2.5" />
+      <text x="480" y="124" fill="#FFFFFF" font-family="sans-serif" font-size="10" font-weight="600" text-anchor="middle">Worker A</text>
+
+      <!-- Worker 2 -->
+      <circle cx="480" cy="280" r="32" fill="#1E293B" stroke="#38BDF8" stroke-width="2.5" />
+      <text x="480" y="284" fill="#FFFFFF" font-family="sans-serif" font-size="10" font-weight="600" text-anchor="middle">Worker B</text>
+
+      <!-- DB Node -->
+      <circle cx="780" cy="120" r="32" fill="#1E293B" stroke="#A855F7" stroke-width="2.5" />
+      <text x="780" y="124" fill="#FFFFFF" font-family="sans-serif" font-size="10" font-weight="600" text-anchor="middle">Primary DB</text>
+
+      <!-- Redis Cache -->
+      <circle cx="780" cy="280" r="32" fill="#1E293B" stroke="#EF4444" stroke-width="2.5" />
+      <text x="780" y="284" fill="#FFFFFF" font-family="sans-serif" font-size="10" font-weight="600" text-anchor="middle">Redis Clust</text>
+
+      <!-- Sink / Analytics -->
+      <circle cx="900" cy="200" r="36" fill="#1E293B" stroke="#F59E0B" stroke-width="3" />
+      <text x="900" y="204" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Kafka Bus</text>
+    </g>
+  </g>
+</svg>
