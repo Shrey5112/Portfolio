@@ -59,8 +59,11 @@ export async function POST(request: Request) {
     }
 
     const resend = new Resend(apiKey);
-    const fromAddress =
-      process.env.RESEND_FROM_EMAIL || "Portfolio Contact <onboarding@resend.dev>";
+    const fromAddress = (
+      process.env.RESEND_FROM_EMAIL || "Portfolio Contact <onboarding@resend.dev>"
+    )
+      .replace(/[^\x20-\x7E]/g, "")
+      .trim();
 
     // Escape HTML special characters for the email body
     const escapedMessage = message
