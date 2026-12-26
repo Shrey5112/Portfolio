@@ -28,7 +28,7 @@ export function Footer() {
                 S
               </span>
               <span className="tracking-tight">
-                Shrey<span className="text-indigo-500">.</span>
+                Shrey Shah
               </span>
             </Link>
 
@@ -109,7 +109,7 @@ export function Footer() {
             <ul className="space-y-2.5 text-sm">
               <li>
                 <a
-                  href="https://github.com"
+                  href="https://github.com/Shrey5112"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-white transition-colors"
@@ -120,7 +120,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/shrey-shah-3a9638258/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-white transition-colors"

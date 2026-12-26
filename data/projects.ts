@@ -175,6 +175,61 @@ export const projectsData: Project[] = [
     ],
   },
   {
+    title: "BrainKey – DMIT Assessment & Report Management Platform",
+    slug: "brainkey",
+    description:
+      "A full-stack DMIT (Dermatoglyphics Multiple Intelligence Test) assessment and management platform managing customer registration, 30-image fingerprint submissions, verification, biometric data entry, 32-page multilingual PDF reports, counselling workflows, and legacy Laravel 5.4 to React/Next.js + FastAPI modernization.",
+    category: "Company (Technostacks)",
+    technologies: [
+      "Next.js",
+      "React.js",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "MySQL",
+      "SQLAlchemy",
+      "Redis",
+      "Celery",
+      "WeasyPrint",
+      "Laravel",
+      "PHP",
+      "Docker",
+    ],
+    image: "/images/projects/brainkey.svg",
+    featured: true,
+    problem:
+      "The legacy Laravel 5.4 Blade application tightly coupled complex multi-stage DMIT workflows—30-image fingerprint verification, biometric data entry, methodology-based calculations, 32-page multilingual PDF report generation, franchise billing, and counselling—making maintenance and scaling difficult.",
+    solution:
+      "Contributing to the full-stack modernization from Laravel 5.4 to a decoupled Next.js 16 + React 19 frontend and Python FastAPI backend (SQLAlchemy 2, MySQL 8, Celery/Redis, WeasyPrint) while preserving legacy ReportController calculation parity, 5-tier RBAC, and separate storage lifecycles for uploads vs. reports.",
+    features: [
+      "End-to-end 7-stage lifecycle: registration, 30-image ZIP upload (10 fingers × 3 angles), verification, re-upload, biometric entry, PDF generation, and counselling",
+      "5-tier Role-Based Access Control (Super Admin, Sub Admin, Super Franchise, Sub Franchise, Customer) across all modules",
+      "Biometric data management for fingerprint pattern codes, ridge counts, and ATD angles driving methodology-based DMIT outputs",
+      "Methodology-based assessment outputs (IQ, EQ, AQ, CQ, VAK learning preferences, Multiple Intelligence, brain-lobe analysis, and career-fit recommendations)",
+      "Automated 32-page multilingual PDF report generation with separate permanent report storage",
+      "Automated 10-day retention lifecycle for temporary fingerprint ZIP archives tracked via fingerprints_uploaded_at",
+      "Operational modules including PIN management, invoices/payments, announcements, opportunities, help/support, and counselling CRM queues",
+    ],
+    architecture: [
+      "Legacy System: PHP, Laravel 5.4, Blade templates, MySQL, and JavaScript (ReportController.php as authoritative calculation source)",
+      "Modern Frontend: Next.js 16 (App Router), React 19, TypeScript, and modular component architecture",
+      "Modern Backend: Python, FastAPI, SQLAlchemy 2, and async MySQL 8 (aiomysql)",
+      "Async & PDF Pipeline: Celery workers with Redis broker and WeasyPrint HTML-to-PDF multilingual templates",
+      "Infrastructure: Dockerized development environment with separated frontend/backend repositories oriented for AWS deployment",
+    ],
+    challenges: [
+      "Preserving exact legacy business logic and calculation parity from Laravel's ReportController.php during migration",
+      "Enforcing nuanced 5-role permission rules across announcements, help/support auditing, opportunities, and counselling queues",
+      "Managing separate file lifecycles—temporary 10-day fingerprint ZIP archives vs. permanently retained 32-page PDF reports",
+      "Coordinating 30-image fingerprint review, rejection, and customer re-upload workflows reliably",
+    ],
+    outcomes: [
+      "Streamlined multi-stage DMIT assessment operations across admin, franchise, and customer workflows",
+      "Decoupled monolithic Laravel 5.4 workflows into independently maintainable frontend and backend architectures",
+      "Documented and preserved authoritative biometric calculation rules, RBAC permissions, and storage lifecycle policies",
+    ],
+  },
+  {
     title: "Event-Booking-Platform (EventHub)",
     slug: "event-booking-platform",
     description:
@@ -224,6 +279,7 @@ export const projectsData: Project[] = [
     ],
     image: "/images/projects/api-gateway.svg",
     github: "https://github.com/Shrey5112/Product-Base-System",
+    live: "https://product-base-system-3mfk.vercel.app",
     featured: false,
     problem:
       "Digital course creators and merchants need an integrated commerce architecture that handles one-time physical goods alongside recurring auto-renewing subscriptions with bulletproof billing webhooks.",
@@ -249,44 +305,50 @@ export const projectsData: Project[] = [
     ],
   },
   {
-    title: "Custom React E-Commerce Storefront",
-    slug: "custom-ecommerce-platform",
+    title: "Full-Stack Blog Platform",
+    slug: "blog-website",
     description:
-      "A custom-built e-commerce storefront engineered with React and modern JavaScript, featuring dynamic product filtering, responsive shopping cart state, and seamless checkout flows, deployed on Vercel.",
+      "A full-stack MERN blog publishing platform featuring a Jodit rich-text editor, JWT cookie-based authentication, Cloudinary media uploads, Redux Toolkit persisted state, and dark/light theme support, deployed live on Vercel.",
     category: "GitHub Project",
     technologies: [
       "React.js",
-      "JavaScript (ES6+)",
-      "HTML5",
-      "CSS3",
+      "Express.js",
+      "MongoDB",
+      "Node.js",
+      "Redux Toolkit",
       "Tailwind CSS",
+      "Cloudinary",
       "Vercel",
     ],
-    image: "/images/projects/ecommerce-platform.svg",
-    github: "https://github.com/Shrey5112/Ecommerce-web-technology",
-    live: "https://ecommerce-web-technology.vercel.app",
+    image: "/images/projects/blog-website.svg",
+    github: "https://github.com/Shrey5112/Blog-website",
+    live: "https://blog-website-three-topaz.vercel.app",
     featured: false,
     problem:
-      "Traditional shopping interfaces often suffer from sluggish filtering, clunky cart updates, and poor mobile responsiveness that hurt conversion rates.",
+      "Publishing platforms need a smooth writing experience, reliable media uploads, persistent user sessions, and responsive reading layouts without sacrificing theme customization or speed.",
     solution:
-      "Built a modern, component-driven e-commerce interface featuring instant product search, category filtering, persistent cart state, and smooth checkout animations.",
+      "Engineered a decoupled full-stack MERN application combining a React 19 + Vite frontend (with Radix UI primitives, Redux Persist, and Jodit rich-text editing) and an Express 5 + MongoDB REST API secured by JWT cookies and bcrypt.",
     features: [
-      "Instant product search and multi-facet category filtering",
-      "Persistent cart drawer with real-time tax and shipping calculation",
-      "Responsive, mobile-first design adhering to modern UI/UX standards",
-      "Clean modular component architecture with reusable UI elements",
+      "Rich-text article authoring and editing powered by Jodit editor",
+      "Secure user authentication with bcrypt password hashing and HTTP-only JWT cookies",
+      "Cover image and media upload pipeline using Multer, DataURI, and Cloudinary",
+      "Global client state with Redux Toolkit and persisted sessions via redux-persist",
+      "Accessible Radix UI dialogs, dropdowns, switches, and responsive Tailwind CSS 4 styling",
+      "Dark and light theme toggle via next-themes with toast notifications (Sonner & React Toastify)",
     ],
     architecture: [
-      "Frontend: React.js with modular component tree and hooks-based state management",
-      "Styling: Modern CSS3 Flexbox/Grid with Tailwind CSS utility architecture",
-      "Deployment: Continuous deployment on Vercel edge network",
+      "Frontend: React 19, Vite 7, React Router DOM 7, Redux Toolkit with redux-persist, Tailwind CSS 4, and Radix UI",
+      "Backend API: Node.js, Express 5 REST API with CORS, cookie-parser, JWT auth, and bcryptjs",
+      "Database & Media: MongoDB with Mongoose 8 ODM, Multer, and Cloudinary cloud storage",
+      "Deployment: Frontend deployed live on Vercel at blog-website-three-topaz.vercel.app",
     ],
     challenges: [
-      "Managing complex cart mutations and inventory limits across multiple product variations",
+      "Coordinating authenticated cross-origin cookie sessions reliably between the Vite React client and Express 5 backend",
+      "Handling multipart image uploads seamlessly from the browser through Multer/DataURI into Cloudinary",
     ],
     outcomes: [
-      "Achieved sub-100ms instant client-side product filtering",
-      "Live deployment available at ecommerce-web-technology.vercel.app",
+      "Shipped and deployed live application at blog-website-three-topaz.vercel.app",
+      "Open-source full-stack codebase available on GitHub at Shrey5112/Blog-website",
     ],
   },
   {
@@ -320,39 +382,6 @@ export const projectsData: Project[] = [
     outcomes: [
       "Successfully launched live web game at game-in-vue.vercel.app",
       "Open-source codebase on GitHub at Shrey5112/Game-in-vue",
-    ],
-  },
-  {
-    title: "Real-Time Weather Forecasting App",
-    slug: "weather-app",
-    description:
-      "A sleek weather forecast application featuring instant location lookup, live meteorological metrics, dynamic background conditions, and responsive design, deployed on Vercel.",
-    category: "GitHub Project",
-    technologies: ["JavaScript", "HTML5", "CSS3", "REST Weather API", "Vercel"],
-    image: "/images/projects/ai-analytics.svg",
-    github: "https://github.com/Shrey5112/Weather-App",
-    live: "https://weather-app-theta-lyart-17.vercel.app",
-    featured: false,
-    problem:
-      "Weather tools often bombard users with cluttered tables instead of presenting essential temperature, humidity, wind, and forecast trends at a glance.",
-    solution:
-      "Engineered a clean glassmorphism weather UI that fetches real-time meteorological data asynchronously with instant error handling and caching.",
-    features: [
-      "Instant city search with live asynchronous temperature and conditions lookup",
-      "Extended multi-day forecast breakdown and hourly weather trends",
-      "Dynamic visual styling adapting to sunny, rainy, and overcast weather conditions",
-      "Live deployment accessible on Vercel",
-    ],
-    architecture: [
-      "Frontend: Vanilla JavaScript ES6+, HTML5 semantic markup, CSS3 glassmorphism",
-      "API: Open weather REST API with error handling and fallback states",
-    ],
-    challenges: [
-      "Gracefully handling API rate limits and network latency on slow mobile connections",
-    ],
-    outcomes: [
-      "Shipped live web app at weather-app-theta-lyart-17.vercel.app",
-      "Code publicly available on GitHub at Shrey5112/Weather-App",
     ],
   },
 ];

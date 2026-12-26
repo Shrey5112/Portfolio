@@ -116,11 +116,11 @@ export function About() {
               <div className="space-y-3 pt-4 border-t border-slate-200/80 dark:border-white/[0.08] text-sm text-slate-600 dark:text-slate-300">
                 <div className="flex items-center justify-between">
                   <span className="text-slate-500 dark:text-slate-400">Current Role</span>
-                  <span className="font-semibold text-slate-800 dark:text-slate-200">Jr. Software Developer</span>
+                  <span className="font-semibold text-slate-800 dark:text-slate-200">Software Developer</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-slate-500 dark:text-slate-400">Company Timeline</span>
-                  <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">Trainee (Jul&apos;25) &rarr; Jr. Dev (Oct&apos;25 &ndash; Present)</span>
+                  <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">Trainee (Jul&apos;25) &rarr; Software Developer (Oct&apos;25 &ndash; Present)</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-slate-500 dark:text-slate-400">Core Platforms</span>

@@ -115,7 +115,7 @@ export function Navbar() {
               S
             </span>
             <span className="tracking-tight">
-              Shrey<span className="text-indigo-500">.</span>
+              Shrey Shah
             </span>
           </Link>
 

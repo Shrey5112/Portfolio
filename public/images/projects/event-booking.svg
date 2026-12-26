@@ -111,7 +111,7 @@
       <text x="20" y="60" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">TypeScript · Next.js · Node.js</text>
       <rect x="20" y="80" width="70" height="22" rx="11" fill="#10B981" fill-opacity="0.15" />
       <text x="55" y="95" fill="#10B981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Fast Filling</text>
-      <text x="20" y="150" fill="#A855F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Explore Event &rarr;</text>
+      <text x="20" y="150" fill="#A855F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Explore Event →</text>
 
       <!-- Card 2 -->
       <g transform="translate(340, 0)">
@@ -120,7 +120,7 @@
         <text x="20" y="60" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">State management &amp; component patterns</text>
         <rect x="20" y="80" width="70" height="22" rx="11" fill="#3B82F6" fill-opacity="0.15" />
         <text x="55" y="95" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Live Demo</text>
-        <text x="20" y="150" fill="#A855F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Explore Event &rarr;</text>
+        <text x="20" y="150" fill="#A855F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Explore Event →</text>
       </g>
     </g>
   </g>

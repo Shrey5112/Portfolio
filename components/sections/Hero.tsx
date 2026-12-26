@@ -326,7 +326,7 @@ export function Hero() {
                     <div className="space-y-2 text-xs">
                       <div className="flex items-center justify-between p-2 rounded-lg bg-slate-100/70 dark:bg-white/5">
                         <span className="text-slate-500 dark:text-slate-400">Current Role</span>
-                        <span className="font-semibold text-indigo-600 dark:text-indigo-400">Jr. Software Developer</span>
+                        <span className="font-semibold text-indigo-600 dark:text-indigo-400">Software Developer</span>
                       </div>
                       <div className="flex items-center justify-between p-2 rounded-lg bg-slate-100/70 dark:bg-white/5">
                         <span className="text-slate-500 dark:text-slate-400">Company Projects</span>

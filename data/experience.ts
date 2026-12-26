@@ -2,7 +2,7 @@ import { ExperienceItem } from "@/types";
 
 export const experienceData: ExperienceItem[] = [
   {
-    position: "Jr. Software Developer",
+    position: "Software Developer",
     company: "Technostacks Infotech",
     companyUrl: "https://technostacks.com",
     duration: "October 2025 — Present",
@@ -45,7 +45,7 @@ export const experienceData: ExperienceItem[] = [
       "Mastered production frontend architectures using React.js, Next.js, TypeScript, and Tailwind CSS.",
       "Built and tested RESTful APIs with Node.js, Express, and NestJS connecting to PostgreSQL relational databases.",
       "Developed interactive prototypes and state management flows with Zustand and React Query.",
-      "Successfully transitioned from trainee to Jr. Software Developer through outstanding project contributions.",
+      "Successfully transitioned from trainee to Software Developer through outstanding project contributions.",
     ],
     technologies: [
       "JavaScript",

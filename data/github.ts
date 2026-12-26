@@ -45,15 +45,6 @@ export const githubData: GithubStats = {
       topics: ["javascript", "react", "ecommerce", "cart", "web-technology"],
     },
     {
-      name: "Weather-App",
-      description: "Real-time meteorological forecast web application featuring polished responsive UI and instant location lookup.",
-      language: "JavaScript",
-      stars: 2,
-      forks: 1,
-      url: "https://github.com/Shrey5112/Weather-App",
-      topics: ["javascript", "weather-api", "responsive-ui", "vercel"],
-    },
-    {
       name: "Mern-auth",
       description: "Full-stack authentication system built with MongoDB, Express, React, and Node.js with secure JWT tokens.",
       language: "JavaScript",

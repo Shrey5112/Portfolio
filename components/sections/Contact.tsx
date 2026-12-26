@@ -197,7 +197,7 @@ export function Contact() {
 
                 <div className="grid grid-cols-2 gap-2">
                   <a
-                    href="https://linkedin.com"
+                    href="https://www.linkedin.com/in/shrey-shah-3a9638258/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 p-3 rounded-xl bg-slate-100/60 dark:bg-white/5 border border-slate-200/60 dark:border-white/10 hover:border-indigo-500 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-white transition-colors"
@@ -207,7 +207,7 @@ export function Contact() {
                   </a>
 
                   <a
-                    href="https://github.com"
+                    href="https://github.com/Shrey5112"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 p-3 rounded-xl bg-slate-100/60 dark:bg-white/5 border border-slate-200/60 dark:border-white/10 hover:border-indigo-500 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-white transition-colors"
